@@ -1,0 +1,8 @@
+#include <stdio.h>
+
+int main() {
+    // La función printf es la encargada de mostrar texto
+    printf("Bienvenidos a C\n");
+    
+    return 0;
+}
